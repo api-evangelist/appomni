@@ -68,6 +68,9 @@ artifacts:
   heartbeat/2026-11-27.yml:
     method: unknown
     evidence: no authorship recorded
+  heartbeat/2026-12-04.yml:
+    method: unknown
+    evidence: no authorship recorded
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -92,7 +95,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-28T064118.yml:
+  kin/checks-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -146,21 +149,6 @@ artifacts:
   kin/score-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-30T164151.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-10-31T095417.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T171331.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-01T200237.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
-  kin/score-2026-11-02T082323.yml:
-    method: generated
-    evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
@@ -171,6 +159,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-28T064118.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   lifecycle/appomni-lifecycle.yml:
@@ -266,33 +257,78 @@ artifacts:
   openapi/appomni-valuelist-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/appomni-agentguard-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/appomni-ai-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/appomni-audit-logs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appomni-authorization-tokens-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appomni-beta-policy-assessment-stats-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/appomni-compliance-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/appomni-custom-field-values-for-a-monitored-service-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appomni-custom-fields-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/appomni-developer-platform-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/appomni-discovery-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/appomni-discovery-insights-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
   overlays/appomni-identity-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/appomni-identity-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appomni-insights-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appomni-marlin-ai-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/appomni-monitored-services-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/appomni-monitored-services-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/appomni-policies-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/appomni-reports-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/appomni-scim-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/appomni-scim-user-management-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/appomni-security-events-api-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/appomni-users-and-roles-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/appomni-valuelist-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/appomni-packages.yml:
     method: searched
     evidence: declared in the artifact
